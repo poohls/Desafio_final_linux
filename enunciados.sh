@@ -13,7 +13,7 @@
 # ========================================================
 
 
- ---[ DESAFIO 01 — Cartão de Apresentação do Sistema ]---
+# ---[ DESAFIO 01 — Cartão de Apresentação do Sistema ]---
 #
 # Crie um script chamado "info_sistema.sh" que exiba um
 # cartão de boas-vindas contendo:
@@ -29,7 +29,7 @@
 #   - Saída formatada e legível no terminal
 
 
- ---[ DESAFIO 02 — Calculadora Simples ]---
+# ---[ DESAFIO 02 — Calculadora Simples ]---
 #
 # Crie um script chamado "calculadora.sh" que:
 #
@@ -44,7 +44,7 @@
 #   - Cálculo utilizando $(( )) ou bc
 
 
----[ DESAFIO 03 — Classificador de Notas ]---
+# ---[ DESAFIO 03 — Classificador de Notas ]---
 #
 # Crie um script chamado "classificador_notas.sh" que
 # receba a nota de um aluno (0 a 100) e exiba:
@@ -63,7 +63,7 @@
 #   - Validação da entrada
 
 
- ---[ DESAFIO 04 — Verificador de Arquivos ]---
+# ---[ DESAFIO 04 — Verificador de Arquivos ]---
 #
 # Crie um script chamado "verificador.sh" que receba
 # um ou mais caminhos como argumentos da linha de comando
@@ -82,7 +82,7 @@
 #   - Laço for
 
 
- ---[ DESAFIO 05 — Renomeador em Massa ]---
+# ---[ DESAFIO 05 — Renomeador em Massa ]---
 #
 # Crie um script chamado "renomear.sh" que adicione um
 # prefixo a todos os arquivos de uma extensão específica
@@ -99,7 +99,7 @@
 #   - Contagem de arquivos processados
 
 
- ---[ DESAFIO 06 — Menu de Administração do Sistema ]---
+# ---[ DESAFIO 06 — Menu de Administração do Sistema ]---
 #
 # Crie um script chamado "menu_admin.sh" com um menu
 # interativo que ofereça as seguintes opções:
@@ -121,7 +121,7 @@
 #   - Uso de read para capturar a escolha
 
 
- ---[ DESAFIO 07 — Biblioteca de Funções Utilitárias ]---
+# ---[ DESAFIO 07 — Biblioteca de Funções Utilitárias ]---
 #
 # Crie um script chamado "utils.sh" que implemente:
 #
@@ -142,7 +142,7 @@
 #   - Chamada de funções com argumentos ($1)
 
 
- ---[ DESAFIO 08 — Analisador de Logs ]---
+# ---[ DESAFIO 08 — Analisador de Logs ]---
 #
 # Crie um script chamado "analisador_log.sh" que receba
 # um arquivo de log como argumento e gere um relatório:
@@ -161,7 +161,7 @@
 #   - Uso de awk, sort e/ou uniq
 
 
- ---[ DESAFIO 09 — Monitor de Serviços com Log ]---
+# ---[ DESAFIO 09 — Monitor de Serviços com Log ]---
 #
 # Crie um script chamado "monitor_servicos.sh" que:
 #
@@ -180,7 +180,7 @@
 #   - Laço de repetição para iterar na lista de serviços
 
 
- ---[ DESAFIO 10 — Backup Automatizado (Projeto Integrador) ]---
+# ---[ DESAFIO 10 — Backup Automatizado (Projeto Integrador) ]---
 #
 # Crie um script chamado "backup.sh" que realize o backup
 # compactado de um diretório. Deve:
